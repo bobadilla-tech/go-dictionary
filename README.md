@@ -387,13 +387,13 @@ dataset verification lived.
 ## Used in Production
 
 This package powers the
-[Dictionary](https://requiems.xyz/en/apis/dictionary) endpoint on
-[Requiems API](https://requiems.xyz), an all-in-one backend API for SaaS
+[Dictionary](https://requiemsapi.com/en/apis/dictionary) endpoint on
+[Requiems API](https://requiemsapi.com), an all-in-one backend API for SaaS
 products (auth, fraud detection, payments intelligence, global data, data
 integrity).
 
-- Full API docs: https://requiems.xyz/en/apis
-- Systems overview: https://requiems.xyz/en/systems
+- Full API docs: https://requiemsapi.com/en/apis
+- Systems overview: https://requiemsapi.com/en/systems
 
 Need more language tooling? Requiems API's **Text & Language** system also
 provides thesaurus lookups, spell checking, language detection, sentiment
